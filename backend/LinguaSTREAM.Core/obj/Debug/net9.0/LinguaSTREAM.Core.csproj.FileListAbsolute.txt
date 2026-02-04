@@ -1,0 +1,12 @@
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/bin/Debug/net9.0/LinguaSTREAM.Core.deps.json
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/bin/Debug/net9.0/LinguaSTREAM.Core.dll
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/bin/Debug/net9.0/LinguaSTREAM.Core.pdb
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/obj/Debug/net9.0/LinguaSTREAM.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/obj/Debug/net9.0/LinguaSTREAM.Core.AssemblyInfoInputs.cache
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/obj/Debug/net9.0/LinguaSTREAM.Core.AssemblyInfo.cs
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/obj/Debug/net9.0/LinguaSTREAM.Core.csproj.CoreCompileInputs.cache
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/obj/Debug/net9.0/LinguaSTREAM.Core.sourcelink.json
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/obj/Debug/net9.0/LinguaSTREAM.Core.dll
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/obj/Debug/net9.0/refint/LinguaSTREAM.Core.dll
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/obj/Debug/net9.0/LinguaSTREAM.Core.pdb
+/home/alexander/LinguaSTREAM/backend/LinguaSTREAM.Core/obj/Debug/net9.0/ref/LinguaSTREAM.Core.dll

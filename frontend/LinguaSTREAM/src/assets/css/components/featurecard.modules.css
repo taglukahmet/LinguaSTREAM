@@ -1,0 +1,59 @@
+@keyframes fadeSlideUp {
+    0% {
+        transform: translateY(30px);
+        opacity: 0;
+
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+
+    }
+  }
+
+  @keyframes Glow-stone{
+    0% {
+        text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    }
+    50% {
+        text-shadow: 0 0 20px oklch(68.5% 0.169 237.323), 0 0 40px oklch(68.5% 0.169 237.323);
+    }
+    70% {
+        text-shadow: 0 0 20px oklch(68.5% 0.169 237.323), 0 0 40px oklch(68.5% 0.169 237.323);
+    }
+    100% {
+        text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    }
+  }
+
+.animate-fadeSlideUp-stone-card {
+    animation: fadeSlideUp 2s ease-out forwards;
+}
+.animate-fadeSlideUp1-stone {
+    animation: fadeSlideUp 1s ease-out forwards, Glow-stone 3s ease-out forwards;
+    animation-delay: 2000ms;
+}
+.animate-fadeSlideUp05-stone {
+    animation: fadeSlideUp 1s ease-out forwards, Glow-stone 3s ease-out forwards;
+    animation-delay: 2500ms;
+}
+.animate-fadeSlideUp15-stone {
+    animation: fadeSlideUp 1s ease-out forwards, Glow-stone 3s ease-out forwards;
+    animation-delay: 3500ms;
+}
+.animate-fadeSlideUp25-stone {
+    animation: fadeSlideUp 1s ease-out forwards, Glow-stone 3s ease-out forwards;
+    animation-delay: 4500ms;
+}
+.animate-fadeSlideUp35-stone {
+    animation: fadeSlideUp 1s ease-out forwards, Glow-stone 3s ease-out forwards;
+    animation-delay: 5500ms;
+}
+.animate-fadeSlideUp45-stone {
+    animation: fadeSlideUp 1s ease-out forwards, Glow-stone 3s ease-out forwards;
+    animation-delay: 6500ms;
+}
+.animate-fadeSlideUp60-stone {
+    animation: fadeSlideUp 1s ease-out forwards, Glow-stone 3s ease-out forwards;
+    animation-delay: 7000ms;
+}

@@ -1,0 +1,94 @@
+@keyframes fadeSlideUp {
+    0% {
+        transform: translateY(30px);
+        opacity: 0;
+
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+
+    }
+  }
+
+  @keyframes Glow {
+    0% {
+        text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    }
+    50% {
+        text-shadow: 0 0 20px rgba(251, 191, 36, 0.8), 0 0 40px rgba(251, 191, 36, 0.5);
+    }
+    70% {
+        text-shadow: 0 0 20px rgba(251, 191, 36, 0.8), 0 0 40px rgba(251, 191, 36, 0.5);
+    }
+    100% {
+        text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    }
+  }
+  
+  @keyframes Glow-stoned {
+    0% {
+        text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    }
+    50% {
+        text-shadow: 0 0 20px oklch(68.5% 0.169 237.323), 0 0 40px oklch(48.5% 0.169 237.323);
+    }
+    70% {
+        text-shadow: 0 0 20px oklch(68.5% 0.169 237.323), 0 0 40px oklch(48.5% 0.169 237.323);
+    }
+    100% {
+        text-shadow: 0 0 10px oklch(78.5% 0.169 237.323);
+    }
+  }
+
+  @keyframes Glow-teal{
+    0% {
+        text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    }
+    50% {
+        text-shadow: 0 0 20px oklch(77.7% 0.152 181.912), 0 0 40px oklch(57.7% 0.152 181.912);
+    }
+    70% {
+        text-shadow: 0 0 20px oklch(77.7% 0.152 181.912), 0 0 40px oklch(57.7% 0.152 181.912);
+    }
+    100% {
+        text-shadow: 0 0 5px oklch(87.7% 0.152 181.912);
+    }
+  }
+  
+.animate-fadeSlideUp {
+    animation: fadeSlideUp 1s ease-out forwards, Glow 3s ease-out forwards;
+}
+.animate-fadeSlideUp-stone {
+    animation: fadeSlideUp 1s ease-out forwards, Glow-stoned 3s ease-out forwards;
+}
+.animate-fadeSlideUp05 {
+    animation: fadeSlideUp 1s ease-out forwards, Glow 3s ease-out forwards;
+    animation-delay: 500ms;
+}
+.animate-fadeSlideUp15 {
+    animation: fadeSlideUp 1s ease-out forwards, Glow 3s ease-out forwards;
+    animation-delay: 1500ms;
+}
+.animate-fadeSlideUp25 {
+    animation: fadeSlideUp 1s ease-out forwards, Glow 3s ease-out forwards;
+    animation-delay: 2500ms;
+}
+.animate-fadeSlideUp35 {
+    animation: fadeSlideUp 1s ease-out forwards, Glow 3s ease-out forwards;
+    animation-delay: 3500ms;
+}
+.animate-fadeSlideUp45 {
+    animation: fadeSlideUp 1s ease-out forwards, Glow 3s ease-out forwards;
+    animation-delay: 4500ms;
+}
+.animate-fadeSlideUp60 {
+    animation: fadeSlideUp 1s ease-out forwards, Glow 3s ease-out forwards;
+    animation-delay: 6000ms;
+}
+
+/* for the STREAM page */
+
+.animate-fadeSlideUp-teal {
+    animation: fadeSlideUp 1s ease-out forwards, Glow-teal 3s ease-out forwards ;
+}
